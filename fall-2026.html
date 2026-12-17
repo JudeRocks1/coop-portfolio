@@ -111,11 +111,11 @@
           <section id="goals" class="mb-5">
             <h2 class="h3 fw-bold border-bottom pb-2 mb-3">Goals &amp; Reflection</h2>
             <p class="text-secondary mb-4">
-              At the start of the term, I set five concrete learning outcomes focused on
-              hands-on delivery, communication, and system design. Here is what I aimed
-              for and how each one played out.
+              At the start of the term, I set five learning outcomes focused on
+              delivery, communication, and system design. Here is what I aimed
+              for and how each objective played out.
             </p>
-          
+            
             <!-- Goal 1 -->
             <div class="card border-0 shadow-sm mb-3 goal-card">
               <div class="card-body p-4">
@@ -129,29 +129,82 @@
                   literacy.
                 </h3>
                 <p class="small text-secondary mb-2">
-                  <strong>University Cost Estimator:</strong> [A few sentences on what you
-                  did—migrating/securing the endpoints with a server-side PHP wrapper,
-                  keeping secrets outside the web root, adding the opt-out consent flow,
-                  and what you learned about production servers.]
+                  <strong>University Cost Estimator:</strong> I helped migrate the Cost Estimator onto a Red Hat Linux server running Apache with SSL, then focused on how the front end talked to external APIs.
+                  I identified exposed credentials exposed in client-side code resulting in my team wrapping requests in a server-side PHP layer. I also implemented an opt-out consent flow so user profiles are
+                  only created for opted-in visitors. Shipping this project showed me the attention to detail required to deploy code that relies on APIs.
+
                 </p>
                 <p class="small text-secondary mb-0">
-                  <strong>Academic Advisor Booking System:</strong> [A few sentences on
-                  building it with Power Apps, SharePoint, Power Automate, and Microsoft
-                  Graph across 6 offices, diagnosing the UTC/Eastern time-zone defect, and
-                  what changed when licensing forced a web front-end pivot.]
+                  <strong>Academic Advisor Booking System:</strong>
+                  I started building a shared booking tool across six offices using SharePoint, Outlook calendars, and Power Automate, with Power Apps originally planned for the front end.
+                  When licensing limits meant students wouldn't be able to access the Power App, we scrapped that piece and pivoted to Microsoft Forms instead. The flows are still being refined
+                  in development before publishing it to the same Linux environment as the Cost Estimator, and the process taught me how to spot UTC/Eastern time-zone mismatches in Power Automate and
+                  adapt an architecture when platform limits get in the way.
                 </p>
               </div>
             </div>
-          
-            <!-- Goal 2–5: Copy the same .goal-card block -->
+
+            <!-- Goal 2 -->
             <div class="card border-0 shadow-sm mb-3 goal-card">
               <div class="card-body p-4">
                 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
-                  <span class="text-uppercase text-muted fw-semibold small">Goal 02 &middot; [Short Category]</span>
+                  <span class="text-uppercase text-muted fw-semibold small">Goal 02 &middot; [Problem Solving]</span>
+                  <span class="badge bg-warning-subtle text-warning-emphasis">Adapted</span>
+                </div>
+                <h3 class="h6 fw-bold text-dark mb-3">
+                  Successfully refactor and validate 100% of the target legacy scripts to improve my problem solving ability with root-cause analysis.
+                </h3>
+                <p class="small text-secondary mb-0">
+                  I documented the legacy Microsoft Access convocation system using the Database Documenter tool to export PDFs of its tables, queries, and macros.
+                  Next I compiled these into a migration scope document with supporting Word and Excel files. Co-op students were not allowed full Microsoft Fabric permissions,
+                  so I could not carry out the migration. This showed me how institutional constraints protect sensitive data at the cost of restricting the capabilities of temporary employees.
+                </p>
+              </div>
+            </div>
+
+            <!-- Goal 3 -->
+            <div class="card border-0 shadow-sm mb-3 goal-card">
+              <div class="card-body p-4">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                  <span class="text-uppercase text-muted fw-semibold small">Goal 03 &middot; [Written Communication]</span>
                   <span class="badge bg-success-subtle text-success">Completed</span>
                 </div>
                 <h3 class="h6 fw-bold text-dark mb-3">
-                  [Your descriptive, end-result oriented goal sentence.]
+                  To improve my written communication, I will create standardized interview templates for form owners, maintain structured change logs during software refactoring, and draft comprehensive technical summary documents for every major system investigation.
+                </h3>
+                <p class="small text-secondary mb-0">
+                  [Your explanation and reflection—what worked, what didn't, and what
+                  you'd do differently next time.]
+                </p>
+              </div>
+            </div>
+
+            <!-- Goal 4 -->
+            <div class="card border-0 shadow-sm mb-3 goal-card">
+              <div class="card-body p-4">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                  <span class="text-uppercase text-muted fw-semibold small">Goal 04 &middot; [Inquiry & Analysis]</span>
+                  <span class="badge bg-success-subtle text-success">Completed</span>
+                </div>
+                <h3 class="h6 fw-bold text-dark mb-3">
+                  Prior to stakeholder interviews, I will prepare targeted question inventories, review legacy system documentation/queries, and construct preliminary process maps to improve my inquiry and analysis capabilities.
+                </h3>
+                <p class="small text-secondary mb-0">
+                  [Your explanation and reflection—what worked, what didn't, and what
+                  you'd do differently next time.]
+                </p>
+              </div>
+            </div>
+
+            <!-- Goal 5 -->
+            <div class="card border-0 shadow-sm mb-3 goal-card">
+              <div class="card-body p-4">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                  <span class="text-uppercase text-muted fw-semibold small">Goal 05 &middot; [Time Management]</span>
+                  <span class="badge bg-success-subtle text-success">Completed</span>
+                </div>
+                <h3 class="h6 fw-bold text-dark mb-3">
+                  I will improve my time management abilities to achieve a 90% or higher on-time completion rate for all weekly work term sprint deliverables logged in my daily summaries through the end of the term, while maintaining updated documentation across all assigned project repositories.
                 </h3>
                 <p class="small text-secondary mb-0">
                   [Your explanation and reflection—what worked, what didn't, and what
