@@ -1,0 +1,48 @@
+:root {
+  --report-text: #1f2937;
+  --report-muted: #6b7280;
+  --report-accent: #0d6efd;
+}
+
+body {
+  color: var(--report-text);
+  line-height: 1.7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.report-measure {
+  max-width: 72ch;
+}
+
+.report-content {
+  max-width: 70ch;
+}
+
+.report-content p {
+  margin-bottom: 1.1rem;
+  font-size: 1.03rem;
+}
+
+.sticky-sidebar {
+  position: sticky;
+  top: 5.5rem;
+}
+
+.sticky-sidebar .nav-link {
+  color: var(--report-muted);
+  border-left: 2px solid transparent;
+  padding: 0.35rem 0.9rem;
+}
+
+.sticky-sidebar .nav-link:hover,
+.sticky-sidebar .nav-link.active {
+  color: var(--report-accent);
+  border-left-color: var(--report-accent);
+  font-weight: 500;
+}
+
+.border-dashed {
+  border: 2px dashed #ced4da;
+}
